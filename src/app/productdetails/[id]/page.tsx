@@ -57,7 +57,7 @@ export default async function ProductDetails(props: {
           <div className="flex rate my-8">
             <div className="flex items-center gap-1 text-yellow-400">
               {Array.from({ length: 5 }, (_, i) =>
-                i <div Math.round(myProduct?.ratingsAverage || 0) ? (
+                i < Math.round(myProduct?.ratingsAverage || 0) ? (
                   <FaStar key={i} />
                 ) : (
                   <FaRegStar key={i} />
